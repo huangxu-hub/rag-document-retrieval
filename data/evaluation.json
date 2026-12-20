@@ -1,0 +1,9 @@
+[
+  {"question":"Comment fonctionne un pipeline RAG avec des passages ?", "source":"rag"},
+  {"question":"Quel index HNSW utiliser pour une recherche vectorielle approximative ?", "source":"hnsw"},
+  {"question":"Combien de dimensions possède le modèle SPECTER ?", "source":"embedding"},
+  {"question":"Que mesure le DER en diarisation de la parole ?", "source":"diarisation"},
+  {"question":"Quel langage interroge un graphe RDF avec des triplets ?", "source":"rdf"},
+  {"question":"Comment Clarke–Wright réduit la distance dans les tournées ?", "source":"vrp"},
+  {"question":"Quel est le nom du satellite de Neptune Triton ?", "source":null}
+]
